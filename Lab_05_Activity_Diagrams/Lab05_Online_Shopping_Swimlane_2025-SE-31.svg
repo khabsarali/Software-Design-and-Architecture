@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 980" width="960" height="980" style="background:#ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <marker id="sl-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="sl-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="sl-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+    <filter id="sl-shadow" x="-5%" y="-10%" width="110%" height="125%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Header -->
+  <rect x="20" y="12" width="920" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="480" y="34" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">Partitioned UML Activity Diagram (Swimlanes): Online Shopping System</text>
+  <text x="480" y="52" text-anchor="middle" font-size="11.5" fill="#475569">SEC-532 Software Design &amp; Architecture | Student: Khawaja Absar Ali (2025-SE-31) | Multi-Participant Flow</text>
+
+  <!-- Swimlane Columns -->
+  <!-- Swimlane 1: Customer -->
+  <rect x="20" y="78" width="300" height="890" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="20" y="78" width="300" height="38" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="170" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">👤 Customer</text>
+
+  <!-- Swimlane 2: Store / System -->
+  <rect x="320" y="78" width="360" height="890" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="320" y="78" width="360" height="38" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="500" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">🖥️ E-Commerce Store System</text>
+
+  <!-- Swimlane 3: Payment Gateway -->
+  <rect x="680" y="78" width="260" height="890" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="680" y="78" width="260" height="38" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="810" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">💳 Payment Gateway</text>
+
+  <!-- Initial Node in Customer -->
+  <circle cx="170" cy="140" r="12" fill="#0f172a" />
+  <line x1="170" y1="152" x2="170" y2="175" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)" />
+
+  <!-- Action 1: Open store & select products -->
+  <rect x="45" y="175" width="250" height="40" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="170" y="200" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e3a8a">Open store &amp; select products</text>
+  <line x1="170" y1="215" x2="170" y2="240" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)" />
+
+  <!-- Action 2: Add to cart -->
+  <rect x="45" y="240" width="250" height="40" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="170" y="265" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e3a8a">Add products to cart</text>
+  <line x1="170" y1="280" x2="170" y2="305" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)" />
+
+  <!-- Action 3: Review cart and submit order -->
+  <rect x="55" y="305" width="230" height="40" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="170" y="330" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e3a8a">Review cart &amp; submit order</text>
+
+  <!-- Flow across to Store: Check stock -->
+  <path d="M 285 325 L 350 325 L 350 365 L 380 365" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)" />
+
+  <!-- Action 4: Check stock availability (Store) -->
+  <rect x="380" y="345" width="240" height="40" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="500" y="370" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e3a8a">Check stock availability for items</text>
+  <line x1="500" y1="385" x2="500" y2="410" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)" />
+
+  <!-- Decision 1: All items in stock? -->
+  <polygon points="500,410 570,435 500,460 430,435" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8" filter="url(#sl-shadow)"/>
+  <text x="500" y="439" text-anchor="middle" font-size="11" font-weight="700" fill="#854d0e">In stock?</text>
+
+  <!-- Branch Out of Stock: back to Customer and end -->
+  <path d="M 430 435 L 295 435" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#sl-red)" />
+  <rect x="320" y="415" width="90" height="18" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1"/>
+  <text x="365" y="428" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">[Out of stock]</text>
+
+  <!-- Customer Action: Display "Item Out of Stock" -->
+  <rect x="55" y="415" width="230" height="40" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="170" y="440" text-anchor="middle" font-size="11.5" font-weight="600" fill="#991b1b">View "Item Out of Stock" notice</text>
+  <line x1="170" y1="455" x2="170" y2="480" stroke="#dc2626" stroke-width="2" marker-end="url(#sl-red)" />
+  <!-- Final 1 -->
+  <circle cx="170" cy="495" r="13" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="170" cy="495" r="8" fill="#dc2626" />
+  <text x="170" y="522" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b91c1c">Attempt Ended (Stock)</text>
+
+  <!-- Branch In Stock: Continue in Store -->
+  <line x1="500" y1="460" x2="500" y2="495" stroke="#16a34a" stroke-width="2" marker-end="url(#sl-green)" />
+  <rect x="510" y="468" width="85" height="18" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+  <text x="552" y="481" text-anchor="middle" font-size="9" font-weight="700" fill="#166534">[In stock]</text>
+
+  <!-- Action 5: Calculate payable amount (Store) -->
+  <rect x="380" y="495" width="240" height="40" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="500" y="520" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e3a8a">Calculate payable amount</text>
+
+  <!-- Prompt Customer to Confirm Payment -->
+  <path d="M 380 515 L 295 515 L 295 555 L 285 555" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)"/>
+
+  <!-- Customer Action: Confirm Payment -->
+  <rect x="55" y="540" width="230" height="40" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="170" y="565" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e3a8a">Confirm payment request</text>
+
+  <!-- Customer forwards to Store, which sends to Gateway -->
+  <path d="M 285 565 L 500 565 L 500 595 L 700 595" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)" />
+
+  <!-- Action 6: Process Payment Request (Gateway) -->
+  <rect x="700" y="575" width="220" height="40" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="810" y="600" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e3a8a">Process transaction</text>
+  <line x1="810" y1="615" x2="810" y2="645" stroke="#334155" stroke-width="2" marker-end="url(#sl-arr)" />
+
+  <!-- Decision 2: Payment Succeeded? (Gateway) -->
+  <polygon points="810,645 880,670 810,695 740,670" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8" filter="url(#sl-shadow)"/>
+  <text x="810" y="674" text-anchor="middle" font-size="11" font-weight="700" fill="#854d0e">Approved?</text>
+
+  <!-- Branch Payment Failed -> Store -> Customer -->
+  <path d="M 740 670 L 600 670 L 600 705 L 295 705" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#sl-red)" />
+  <rect x="630" y="655" width="85" height="18" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1"/>
+  <text x="672" y="668" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">[Declined]</text>
+
+  <!-- Customer Action: View Payment Failure Message -->
+  <rect x="55" y="690" width="230" height="40" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="170" y="715" text-anchor="middle" font-size="11.5" font-weight="600" fill="#991b1b">Display payment-failure notice</text>
+  <line x1="170" y1="730" x2="170" y2="755" stroke="#dc2626" stroke-width="2" marker-end="url(#sl-red)" />
+  <!-- Final 2 -->
+  <circle cx="170" cy="770" r="13" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="170" cy="770" r="8" fill="#dc2626" />
+  <text x="170" y="798" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b91c1c">Attempt Ended (Payment)</text>
+
+  <!-- Branch Payment Succeeded -> Store: Record Order -->
+  <path d="M 810 695 L 810 745 L 630 745" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#sl-green)" />
+  <rect x="740" y="725" width="85" height="18" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+  <text x="782" y="738" text-anchor="middle" font-size="9" font-weight="700" fill="#166534">[Approved]</text>
+
+  <!-- Action 7: Record order in database (Store) -->
+  <rect x="380" y="725" width="240" height="40" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" filter="url(#sl-shadow)"/>
+  <text x="500" y="750" text-anchor="middle" font-size="11.5" font-weight="600" fill="#166534">Record order details in database</text>
+
+  <!-- Action 8: Send confirmation to Customer -->
+  <path d="M 380 750 L 330 750 L 330 830 L 295 830" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#sl-green)" />
+
+  <!-- Customer Action: Receive & Display Order Confirmation -->
+  <rect x="45" y="815" width="250" height="44" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8" filter="url(#sl-shadow)"/>
+  <text x="170" y="835" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">Show order confirmation</text>
+  <text x="170" y="849" text-anchor="middle" font-size="10" fill="#166534">with assigned order number</text>
+
+  <line x1="170" y1="859" x2="170" y2="890" stroke="#16a34a" stroke-width="2" marker-end="url(#sl-green)" />
+  <!-- Final 3: Order Completed Successfully -->
+  <circle cx="170" cy="905" r="14" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <circle cx="170" cy="905" r="9" fill="#16a34a" />
+  <text x="170" y="934" text-anchor="middle" font-size="10.5" font-weight="700" fill="#14532d">Order Complete (Success)</text>
+
+</svg>

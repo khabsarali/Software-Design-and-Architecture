@@ -26,6 +26,13 @@ Software-Design-and-Architecture/
 ├── Assignment/
 │   ├── README.md                              # Detailed documentation of Assignment 01 (Lab 02)
 │   └── Assignment_1.pdf                       # Original submitted PDF report
+├── Lab_05_Activity_Diagrams/
+│   ├── README.md                              # Comprehensive documentation of Lab 05 (UML Activity Diagrams)
+│   ├── Lab05_UML_Activity_Diagrams_2025-SE-31.pdf # Official 7-page laboratory report
+│   ├── Lab05_Online_Shopping_2025-SE-31.drawio # Editable Draw.io model for assessed system
+│   ├── Lab05_Online_Shopping_2025-SE-31.png   # Exported high-resolution diagram
+│   ├── Lab05_Login_Practice_2025-SE-31.drawio # Editable Draw.io model for practice login
+│   └── Lab05_Login_Practice_2025-SE-31.png   # Exported practice diagram
 └── README.md                                  # Repository overview and course tracker
 ```
 
@@ -36,6 +43,7 @@ Software-Design-and-Architecture/
 | # | Title / Topic | Domain / Subject | Submission Date | Documentation | Artifact |
 |---|---------------|------------------|-----------------|---------------|----------|
 | **01** | **Assignment 1: From Real-World Concept to Software Object** | Company Management System | Oct 26, 2026 | [Assignment 1 README](./Assignment/README.md) | [PDF Report](./Assignment/Assignment_1.pdf) |
+| **05** | **Lab 05: UML Activity Diagrams (Self-Directed Learning)** | Online Shopping & Order Placement | Nov 17, 2026 | [Lab 05 README](./Lab_05_Activity_Diagrams/README.md) | [PDF Report](./Lab_05_Activity_Diagrams/Lab05_UML_Activity_Diagrams_2025-SE-31.pdf) |
 
 ---
 
