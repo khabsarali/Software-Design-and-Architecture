@@ -2,7 +2,7 @@
 
 Student name: [To be supplied]
 
-Roll number: [To be supplied]
+Roll number: 2025-SE-31
 
 ## Task 1 — Diagnosis
 
@@ -93,4 +93,4 @@ High cohesion makes each module easier to understand because its responsibilitie
 
 ## Submission notes
 
-The four classes and their association multiplicities are proposed design assumptions. Mermaid previews are provided; standalone PNG/PDF exports and student details remain pending.
+The four classes and their association multiplicities are proposed design assumptions. Mermaid previews are provided; standalone PNG/PDF exports and student name remain pending.
