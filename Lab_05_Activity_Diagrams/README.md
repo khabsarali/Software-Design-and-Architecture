@@ -12,6 +12,15 @@
 
 ---
 
+## Tasks
+
+| Part | Work |
+| --- | --- |
+| [A · Essentials](01-Essentials/) | Six notation questions and answers |
+| [B · Student login](02-Student-Login/) | Editable diagram, export and both login paths |
+| [C · Online shopping](03-Online-Shopping/) | Workflow plan, diagram and three test cases |
+| [D · Review](04-Review/) | 172-word explanation, reflection, checklist and Python verification |
+
 ## 📋 Executive Summary & Learning Outcomes
 
 This laboratory module focuses on behavioral process modeling using **Unified Modeling Language (UML) Activity Diagrams**. Activity diagrams model control flow across atomic actions, decision bifurcations, and terminal end states. 
