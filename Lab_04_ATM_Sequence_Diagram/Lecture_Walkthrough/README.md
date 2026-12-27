@@ -1,6 +1,6 @@
 # Task 04 · ATM withdrawal
 
-**Slide 17 discussion.** Place the four participants across the top. Draw their lifelines vertically and read messages from top to bottom as time advances. Each horizontal arrow connects a sender and receiver.
+[Lab 04 submission](../) · **Lecture 04, slide 17.** Place the four participants across the top. Draw their lifelines vertically and read messages from top to bottom as time advances. Each horizontal arrow connects a sender and receiver.
 
 ## Withdrawal sequence
 

@@ -6,6 +6,10 @@
 
 Open the downloaded `.drawio` file in [diagrams.net](https://app.diagrams.net/) using **File → Open From → Device**. Read from top to bottom. At each `alt` frame, follow only the branch whose condition is true.
 
+### Lecture 04 · Task 04
+
+[Trace three withdrawal outcomes](Lecture_Walkthrough/) using the lecture’s PKR 2,000 example. The assessed diagram above uses PKR 5,000 and shows the balance check and debit as separate messages.
+
 ## Design note
 
 The customer inserts a card and enters a PIN. The ATM sends both the card details and the PIN to BankSystem for validation. The outer alternative separates valid and invalid PINs. A rejected PIN ends the interaction with an error message. Only after acceptance can the customer request PKR 5,000. BankSystem asks Account whether the available balance covers the withdrawal. The inner alternative separates the two possible replies. With sufficient funds, BankSystem waits for Account to confirm the debit before approving the withdrawal. The ATM then dispenses cash and displays a success message. With insufficient funds, the ATM displays the refusal without debiting the account or dispensing cash. We assume the network is available and the ATM holds enough cash.

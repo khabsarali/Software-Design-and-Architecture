@@ -1,4 +1,4 @@
-# Assignment 01 (Lab 02): From Real-World Concept to Software Object
+# Lab 02 · Company management (Assignment 01)
 
 > **Course:** Software Design & Architecture (SEC-532)  
 > **Student Name:** Khawaja Absar Ali  
@@ -7,7 +7,8 @@
 > **Semester:** 3rd Semester (Session 2025–29)  
 > **University:** The University of Azad Jammu and Kashmir, Muzaffarabad  
 > **Submission Date:** October 26, 2026  
-> **Document:** [`Assignment_1.pdf`](./Assignment_1.pdf)
+
+[One-page report](Report.pdf) · [Original submission](Assignment_1.pdf) · [C++ validation example](main.cpp)
 
 ---
 
@@ -39,7 +40,7 @@ Ten conceptual classes were identified from the business domain. Each class repr
 | 2 | **`Department`** | Represents functional units (e.g., Development, Design, Marketing) to group employees by role and workflow. |
 | 3 | **`Client`** | Represents external entities or individuals contracting the company for services; tracks relationship details and agreements. |
 | 4 | **`Project`** | Represents client-commissioned deliverables; monitors progress, milestones, deadlines, and task allocation. |
-| 5 | **`Task`** | Represents an atomic work unit within a project, assigned to specific personnel with an tracked status. |
+| 5 | **`Task`** | Represents an atomic work unit within a project, assigned to specific personnel with a tracked status. |
 | 6 | **`Expense`** | Captures organizational expenditure, including timestamp, category, amount, and business purpose. |
 | 7 | **`Invoice`** | Represents formal billing sent to clients, recording amounts due, terms, and payment status. |
 | 8 | **`Payment`** | Records verified financial transactions (incoming client receipts or outgoing vendor settlements). |
@@ -110,7 +111,7 @@ classDiagram
   - `fullName`: Full legal name of the employee.
   - `workEmail`: Official corporate email address for correspondence.
   - `department`: Functional unit to which the employee is assigned.
-  - `jobTitle`: Designated designation/position within the company hierarchy.
+  - `jobTitle`: Position within the company hierarchy.
 - **Methods:**
   - `updateProfile()`: Updates employee contact, personal, or role data.
   - `viewAssignedTasks()`: Retrieves currently allocated project tasks.
@@ -182,3 +183,15 @@ In object-oriented software architecture, real-world concepts are not always suf
 1. **Conceptual Clarity Before Code:** Identifying domain entities and clarifying their boundaries early prevents architectural debt and chaotic dependencies.
 2. **Pure Fabrication has High Value:** Not every class in an object-oriented system maps directly to a tangible real-world item; invented software objects are vital for orchestration, validation, and policy enforcement.
 3. **Foundation for Architecture:** This conceptual model establishes the building blocks for subsequent stages, including UML Class Diagrams, Sequence Diagrams, and architectural design patterns.
+
+## Run the validation example
+
+
+From this directory, run the following commands with a C++17 compiler.
+
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o demo
+./demo
+```
+
+The example focuses on the validation step. Amounts use whole minor currency units. The caller supplies the receipt policy. A successful run prints `Expense checks passed`.
