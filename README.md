@@ -23,6 +23,7 @@ Welcome to the academic repository for **Software Design & Architecture (SEC-532
 
 ```text
 Software-Design-and-Architecture/
+├── Lecture_01_Foundations/                     # Week 1 discussion and C++ example
 ├── Week_04_UML_Models/                       # Registration and ATM sequence exercises
 ├── Week_03_Designing_for_Change/                 # Week 3 discussions and university LMS
 ├── Assignment/
@@ -50,6 +51,7 @@ Software-Design-and-Architecture/
 
 | # | Title / Topic | Domain / Subject | Submission Date | Documentation | Artifact |
 |---|---------------|------------------|-----------------|---------------|----------|
+| Lecture 01 | Foundations of Software Design & Architecture | Course registration | — | [Five activities](./Lecture_01_Foundations/) | [C++ example](./Lecture_01_Foundations/Task_04_Scaling/main.cpp) |
 | Week 04 | Understanding UML models | Course registration and ATM withdrawal | — | [Four tasks](./Week_04_UML_Models/) | [C++ demo](./Week_04_UML_Models/Task_02_Registration/main.cpp) |
 | **01** | **Assignment 1: From Real-World Concept to Software Object** | Company Management System | Oct 26, 2026 | [Assignment 1 README](./Assignment/README.md) | [PDF Report](./Assignment/Assignment_1.pdf) |
 | **04** | UML Sequence Diagram | ATM cash withdrawal | — | [Lab 04 README](./Lab_04_ATM_Sequence_Diagram/README.md) | [PDF diagram](./Lab_04_ATM_Sequence_Diagram/SDA_W04_2025-SE-31.pdf) |
