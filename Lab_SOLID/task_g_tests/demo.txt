@@ -1,0 +1,13 @@
+Card payment: 1600
+Saving registration: Ayesha Tech Symposium
+EMAIL: Registration confirmed
+Cash payment: 2000
+Saving registration: Ali Career Fair
+CONSOLE: Registration confirmed
+Wallet payment: 800
+Saving registration: Sara Design Workshop
+CONSOLE: Registration confirmed
+Saved registrations: 3
+Tech Symposium base price (PKR): 2000
+Career Fair base price (PKR): 2000
+Refund processed

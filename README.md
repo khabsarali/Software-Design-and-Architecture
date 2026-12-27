@@ -37,6 +37,7 @@ Software-Design-and-Architecture/
 │   ├── README.md                              # Lecture activity index
 │   └── Task_01_Student_Management/            # Discussion, Python solution and tests
 ├── Range_of_Cohesion/                        # Lecture exercises and C++ example
+├── Lab_SOLID/                                 # Campus event registration, Tasks A–G
 └── README.md                                  # Repository overview and course tracker
 ```
 
@@ -48,6 +49,7 @@ Software-Design-and-Architecture/
 |---|---------------|------------------|-----------------|---------------|----------|
 | **01** | **Assignment 1: From Real-World Concept to Software Object** | Company Management System | Oct 26, 2026 | [Assignment 1 README](./Assignment/README.md) | [PDF Report](./Assignment/Assignment_1.pdf) |
 | **05** | **Lab 05: UML Activity Diagrams (Self-Directed Learning)** | Online Shopping & Order Placement | Nov 17, 2026 | [Lab 05 README](./Lab_05_Activity_Diagrams/README.md) | [PDF Report](./Lab_05_Activity_Diagrams/Lab05_UML_Activity_Diagrams_2025-SE-31.pdf) |
+| SOLID Lab | Campus event registration | Python refactoring | — | [Tasks A–G](./Lab_SOLID/) | [Design note](./Lab_SOLID/task_a_diagnosis/) · [Class diagram](./Lab_SOLID/diagram.md) |
 | Lecture | Range of Cohesion | Scenarios, code review and discussion | — | [Three exercises](./Range_of_Cohesion/) | [C++ example](./Range_of_Cohesion/Task_02_Order_Service/main.cpp) |
 | **Activity** | **SOLID principles (slide 15)** | University Student Management | — | [Task 01 README](./SOLID_Principles/Task_01_Student_Management/README.md) | [Python solution](./SOLID_Principles/Task_01_Student_Management/main.py) |
 

@@ -1,0 +1,12 @@
+test_decline_stops_workflow (test_registration.RegistrationTests.test_decline_stops_workflow) ... ok
+test_demo_order_and_substitution (test_registration.RegistrationTests.test_demo_order_and_substitution) ... ok
+test_fees (test_registration.RegistrationTests.test_fees) ... ok
+test_focused_channels (test_registration.RegistrationTests.test_focused_channels) ... ok
+test_invalid_seats (test_registration.RegistrationTests.test_invalid_seats) ... ok
+test_repository_keeps_all_fields (test_registration.RegistrationTests.test_repository_keeps_all_fields) ... ok
+test_ticket_capabilities (test_registration.RegistrationTests.test_ticket_capabilities) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
