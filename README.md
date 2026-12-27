@@ -1,5 +1,7 @@
 # Software Design & Architecture (SEC-532)
 
+[Lecture 02 · Library activity, company management report and C++ examples](./Lecture_02/)
+
 Welcome to the academic repository for **Software Design & Architecture (SEC-532)**. This repository houses all assignments, laboratory tasks, conceptual models, and architectural designs developed throughout the 3rd semester.
 
 ---
