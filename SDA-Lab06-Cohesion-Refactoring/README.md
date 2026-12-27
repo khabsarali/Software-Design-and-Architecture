@@ -1,96 +1,35 @@
-# Lab 06 — Cohesion Refactoring
+# Lab 06 · Refactoring a hostel management system
 
-Student name: [To be supplied]
+**Khawaja Absar Ali** · **2025-SE-31**  
+Software Design & Architecture (SEC-532) · BS Software Engineering · Semester 3
 
-Roll number: 2025-SE-31
+[Diagnosis](01-diagnosis/README.md) · [Class models](02-classes/README.md) · [Activity and C++ demo](03-activity/README.md) · [Submission](04-submission/README.md)
 
-## Task 1 — Diagnosis
+## Task 1 · Cohesion diagnosis and grouping
 
-HostelSuperSystem exhibits coincidental cohesion because unrelated tasks are placed together without a common functional purpose. Cooking breakfast, repairing Wi-Fi and calculating salaries require different data and expertise. Changing one responsibility forces unnecessary retesting of the shared class. Separating responsibilities reduces this maintenance burden.
+`HostelSuperSystem` exhibits **coincidental cohesion** because its eight operations share a campus location but no single purpose. Cooking breakfast uses a menu and vegetable stock, while repairing a router needs only its status. A menu change forces developers to revisit the same class that handles payroll and room assignments. That shared boundary makes it harder to decide which tests to rerun and increases the chance of breaking an unrelated service.
 
 | Class | Attributes | Operations | Cohesion |
 |---|---|---|---|
-| StudentServices | studentName, studentRollNo, roomNumber | assignRoomToStudent(), issueGymMembershipCard() | Informational (student service record) |
+| StudentServices | studentName, studentRollNo, roomNumber | assignRoomToStudent(), issueGymMembershipCard() | Informational |
 | MessManagement | breakfastMenu, vegetableStockKg | cookDailyBreakfast(), orderVegetablesFromMarket() | Informational |
-| FinanceAndBilling | electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay | generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt() | Informational (financial records) |
+| FinanceAndBilling | electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay | generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt() | Informational |
 | FacilityMaintenance | wifiRouterStatus | repairBrokenWiFiRouter() | Functional |
 
-## Task 2 — Before
+## Task 2 · Class diagrams
 
-```mermaid
-classDiagram
-class HostelSuperSystem {
--studentName
--studentRollNo
--roomNumber
--breakfastMenu
--vegetableStockKg
--electricityUnitsUsed
--feeAmountPaid
--wifiRouterStatus
--wardenMonthlyPay
-+assignRoomToStudent()
-+cookDailyBreakfast()
-+generateElectricityBill()
-+issueGymMembershipCard()
-+repairBrokenWiFiRouter()
-+calculateWardenSalary()
-+printStudentFeeReceipt()
-+orderVegetablesFromMarket()
-}
-```
+### A · Original design
 
-## After
+![HostelSuperSystem before refactoring](02-classes/before.png)
 
-```mermaid
-classDiagram
-class StudentServices {
--studentName
--studentRollNo
--roomNumber
-+assignRoomToStudent()
-+issueGymMembershipCard()
-}
-class MessManagement {
--breakfastMenu
--vegetableStockKg
-+cookDailyBreakfast()
-+orderVegetablesFromMarket()
-}
-class FinanceAndBilling {
--electricityUnitsUsed
--feeAmountPaid
--wardenMonthlyPay
-+generateElectricityBill()
-+calculateWardenSalary()
-+printStudentFeeReceipt()
-}
-class FacilityMaintenance {
--wifiRouterStatus
-+repairBrokenWiFiRouter()
-}
-FinanceAndBilling "1" -- "0..*" StudentServices : handles fees
-MessManagement "1" -- "0..*" StudentServices : serves residents
-FacilityMaintenance "1" -- "0..*" StudentServices : supports rooms
-```
+### B · Four focused classes
 
-## Task 3 — Sequential cohesion
+![Resident services linked to the kitchen, ledger and network service](02-classes/after.png)
 
-```mermaid
-flowchart TD
- S((Start)) --> A[Determine ingredients from breakfast menu]
- A -->|Required quantities| B[Compare requirements with vegetable stock]
- B -->|Purchase quantities| C[Order vegetables from market]
- C -->|Received ingredients and updated stock| D[Cook daily breakfast]
- D -->|Prepared breakfast| E(((End)))
-```
+## Task 3 · Sequential cohesion
 
-Each step passes its output to the next step; the workflow assumes any required ingredients are received before cooking. These intermediate activities refine the two original mess operations.
+![A breakfast plan becomes an ingredient requirement, reserved stock and a prepared meal](03-activity/breakfast.png)
 
 ## Reflection
 
-High cohesion makes each module easier to understand because its responsibilities are focused. Changes to the mess menu can be tested within MessManagement without unnecessarily modifying unrelated modules. Clear interfaces also make future extensions easier to maintain.
-
-## Submission notes
-
-The four classes and their association multiplicities are proposed design assumptions. Mermaid previews are provided; standalone PNG/PDF exports and student name remain pending.
+Changing the breakfast menu now affects only the kitchen and its tests. I can check a router repair by inspecting the connection status without creating a student payment or calculating a salary. The named hand-offs also make it easier to find a mistake, since I can check the required kilograms before investigating the stock calculation.
