@@ -24,6 +24,7 @@ Welcome to the academic repository for **Software Design & Architecture (SEC-532
 ```text
 Software-Design-and-Architecture/
 ├── Week_04_UML_Models/                       # Registration and ATM sequence exercises
+├── Week_03_Designing_for_Change/                 # Week 3 discussions and university LMS
 ├── Assignment/
 │   ├── README.md                              # Detailed documentation of Assignment 01 (Lab 02)
 │   └── Assignment_1.pdf                       # Original submitted PDF report
@@ -52,6 +53,7 @@ Software-Design-and-Architecture/
 | Week 04 | Understanding UML models | Course registration and ATM withdrawal | — | [Four tasks](./Week_04_UML_Models/) | [C++ demo](./Week_04_UML_Models/Task_02_Registration/main.cpp) |
 | **01** | **Assignment 1: From Real-World Concept to Software Object** | Company Management System | Oct 26, 2026 | [Assignment 1 README](./Assignment/README.md) | [PDF Report](./Assignment/Assignment_1.pdf) |
 | **04** | UML Sequence Diagram | ATM cash withdrawal | — | [Lab 04 README](./Lab_04_ATM_Sequence_Diagram/README.md) | [PDF diagram](./Lab_04_ATM_Sequence_Diagram/SDA_W04_2025-SE-31.pdf) |
+| Week 03 | Designing for Change | University Learning Management System | — | [Discussion guides](./Week_03_Designing_for_Change/) | [Assignment 1](./Week_03_Designing_for_Change/Assignment_01_University_LMS/) |
 | **05** | **Lab 05: UML Activity Diagrams (Self-Directed Learning)** | Online Shopping & Order Placement | Nov 17, 2026 | [Lab 05 README](./Lab_05_Activity_Diagrams/README.md) | [PDF Report](./Lab_05_Activity_Diagrams/Lab05_UML_Activity_Diagrams_2025-SE-31.pdf) |
 | SOLID Lab | Campus event registration | Python refactoring | — | [Tasks A–G](./Lab_SOLID/) | [Design note](./Lab_SOLID/task_a_diagnosis/) · [Class diagram](./Lab_SOLID/diagram.md) |
 | Lecture | Range of Cohesion | Scenarios, code review and discussion | — | [Three exercises](./Range_of_Cohesion/) | [C++ example](./Range_of_Cohesion/Task_02_Order_Service/main.cpp) |
