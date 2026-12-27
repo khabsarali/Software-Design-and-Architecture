@@ -1,5 +1,7 @@
 # Lab 05: UML Activity Diagrams (Self-Directed Learning)
 
+**Additional lab task** · [FYP proposal evaluation and approval](./FYP_Proposal_Approval/) · [One-page diagram](./FYP_Proposal_Approval/FYP.pdf)
+
 > **Course:** Software Design & Architecture (SEC-532)  
 > **Student Name:** Khawaja Absar Ali  
 > **Roll Number:** 2025-SE-31  
