@@ -33,6 +33,9 @@ Software-Design-and-Architecture/
 │   ├── Lab05_Online_Shopping_2025-SE-31.png   # Exported high-resolution diagram
 │   ├── Lab05_Login_Practice_2025-SE-31.drawio # Editable Draw.io model for practice login
 │   └── Lab05_Login_Practice_2025-SE-31.png   # Exported practice diagram
+├── SOLID_Principles/
+│   ├── README.md                              # Lecture activity index
+│   └── Task_01_Student_Management/            # Discussion, Python solution and tests
 └── README.md                                  # Repository overview and course tracker
 ```
 
@@ -44,6 +47,7 @@ Software-Design-and-Architecture/
 |---|---------------|------------------|-----------------|---------------|----------|
 | **01** | **Assignment 1: From Real-World Concept to Software Object** | Company Management System | Oct 26, 2026 | [Assignment 1 README](./Assignment/README.md) | [PDF Report](./Assignment/Assignment_1.pdf) |
 | **05** | **Lab 05: UML Activity Diagrams (Self-Directed Learning)** | Online Shopping & Order Placement | Nov 17, 2026 | [Lab 05 README](./Lab_05_Activity_Diagrams/README.md) | [PDF Report](./Lab_05_Activity_Diagrams/Lab05_UML_Activity_Diagrams_2025-SE-31.pdf) |
+| **Activity** | **SOLID principles (slide 15)** | University Student Management | — | [Task 01 README](./SOLID_Principles/Task_01_Student_Management/README.md) | [Python solution](./SOLID_Principles/Task_01_Student_Management/main.py) |
 
 ---
 
@@ -70,3 +74,4 @@ This repository covers key software design principles and architectural patterns
 ## 📜 License & Academic Integrity
 
 This repository is maintained for educational purposes as part of the coursework for the BS Software Engineering program at The University of Azad Jammu and Kashmir.
+
