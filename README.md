@@ -29,6 +29,7 @@ Software-Design-and-Architecture/
 ├── Assignment/
 │   ├── README.md                              # Detailed documentation of Assignment 01 (Lab 02)
 │   └── Assignment_1.pdf                       # Original submitted PDF report
+├── Lab_03_Course_Registration/                 # UML class diagram, task notes and viva answers
 ├── Lab_04_ATM_Sequence_Diagram/                # UML source, PDF and design note
 ├── Lab_05_Activity_Diagrams/
 │   ├── README.md                              # Comprehensive documentation of Lab 05 (UML Activity Diagrams)
@@ -54,6 +55,7 @@ Software-Design-and-Architecture/
 | Lecture 01 | Foundations of Software Design & Architecture | Course registration | — | [Five activities](./Lecture_01_Foundations/) | [C++ example](./Lecture_01_Foundations/Task_04_Scaling/main.cpp) |
 | Week 04 | Understanding UML models | Course registration and ATM withdrawal | — | [Four tasks](./Week_04_UML_Models/) | [C++ demo](./Week_04_UML_Models/Task_02_Registration/main.cpp) |
 | **01** | **Assignment 1: From Real-World Concept to Software Object** | Company Management System | Oct 26, 2026 | [Assignment 1 README](./Assignment/README.md) | [PDF Report](./Assignment/Assignment_1.pdf) |
+| **03** | **Lab 03: UML Class Diagram** | Student Course Registration System | — | [Lab 03 README](./Lab_03_Course_Registration/README.md) | [Diagram and explanation](./Lab_03_Course_Registration/Tasks_02-09_Class_Diagram/2025-SE-31_Lab03_Registration.pdf) |
 | **04** | UML Sequence Diagram | ATM cash withdrawal | — | [Lab 04 README](./Lab_04_ATM_Sequence_Diagram/README.md) | [PDF diagram](./Lab_04_ATM_Sequence_Diagram/SDA_W04_2025-SE-31.pdf) |
 | Week 03 | Designing for Change | University Learning Management System | — | [Discussion guides](./Week_03_Designing_for_Change/) | [Assignment 1](./Week_03_Designing_for_Change/Assignment_01_University_LMS/) |
 | **05** | **Lab 05: UML Activity Diagrams (Self-Directed Learning)** | Online Shopping & Order Placement | Nov 17, 2026 | [Lab 05 README](./Lab_05_Activity_Diagrams/README.md) | [PDF Report](./Lab_05_Activity_Diagrams/Lab05_UML_Activity_Diagrams_2025-SE-31.pdf) |
