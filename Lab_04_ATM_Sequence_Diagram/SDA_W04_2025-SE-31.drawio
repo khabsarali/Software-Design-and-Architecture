@@ -1,0 +1,274 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ATM withdrawal" id="atm">
+    <mxGraphModel pageWidth="1000" pageHeight="1414" page="1" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="SEC-532    /    SOFTWARE DESIGN AND ARCHITECTURE                                  LAB 04     /     UML SEQUENCE DIAGRAM" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#006958;fontSize=14;fontStyle=1;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="44" y="26" width="910" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="ATM cash withdrawal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=37;fontStyle=1;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="44" y="56" width="900" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="Khawaja Absar Ali     /     2025-SE-31     /     University of Azad Jammu &amp; Kashmir" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#516980;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="44" y="112" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Customer" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#15304A;strokeColor=none;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="23" y="168" width="156" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" edge="1" style="endArrow=none;endSize=9;strokeWidth=1.6;strokeColor=#90A3B3;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="101" y="216" as="sourcePoint" />
+            <mxPoint x="101" y="1315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="ATM" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#15304A;strokeColor=none;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="289" y="168" width="156" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" edge="1" style="endArrow=none;endSize=9;strokeWidth=1.6;strokeColor=#90A3B3;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="216" as="sourcePoint" />
+            <mxPoint x="367" y="1315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="BankSystem" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#15304A;strokeColor=none;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="555" y="168" width="156" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" edge="1" style="endArrow=none;endSize=9;strokeWidth=1.6;strokeColor=#90A3B3;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="633" y="216" as="sourcePoint" />
+            <mxPoint x="633" y="1315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="Account" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#15304A;strokeColor=none;fontColor=#FFFFFF;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="821" y="168" width="156" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" style="endArrow=none;endSize=9;strokeWidth=1.6;strokeColor=#90A3B3;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="899" y="216" as="sourcePoint" />
+            <mxPoint x="899" y="1315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=#516980;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="22" y="382" width="956" height="907" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="alt" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#516980;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="22" y="382" width="57" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" edge="1" style="endArrow=none;endSize=9;strokeWidth=1.6;strokeColor=#516980;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="22" y="1168" as="sourcePoint" />
+            <mxPoint x="978" y="1168" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="[valid PIN]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E1F4EE;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="94" y="387" width="196" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="[invalid PIN]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FCECE6;strokeColor=none;fontColor=#9D3928;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="94" y="1174" width="196" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" vertex="1" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=#516980;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="41" y="646" width="918" height="503" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" vertex="1" value="alt" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#516980;strokeColor=none;fontColor=#FFFFFF;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="41" y="646" width="57" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" edge="1" style="endArrow=none;endSize=9;strokeWidth=1.6;strokeColor=#516980;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="41" y="970" as="sourcePoint" />
+            <mxPoint x="959" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" parent="1" vertex="1" value="[sufficient funds]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E1F4EE;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="113" y="651" width="196" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" vertex="1" value="[insufficient funds]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FCECE6;strokeColor=none;fontColor=#9D3928;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="113" y="976" width="196" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="101" y="259" as="sourcePoint" />
+            <mxPoint x="367" y="259" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" parent="1" vertex="1" value="Insert card" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="105" y="230" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="101" y="306" as="sourcePoint" />
+            <mxPoint x="367" y="306" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26" parent="1" vertex="1" value="Enter PIN" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="105" y="277" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="353" as="sourcePoint" />
+            <mxPoint x="633" y="353" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="28" parent="1" vertex="1" value="Validate PIN (card, PIN)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="371" y="324" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#006958;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="633" y="453" as="sourcePoint" />
+            <mxPoint x="367" y="453" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="30" parent="1" vertex="1" value="PIN accepted" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="371" y="424" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="101" y="507" as="sourcePoint" />
+            <mxPoint x="367" y="507" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="32" parent="1" vertex="1" value="Request PKR 5,000" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="105" y="478" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="561" as="sourcePoint" />
+            <mxPoint x="633" y="561" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" parent="1" vertex="1" value="Withdraw PKR 5,000" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="371" y="532" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="633" y="615" as="sourcePoint" />
+            <mxPoint x="899" y="615" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="36" parent="1" vertex="1" value="Available funds &gt;= PKR 5,000?" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="637" y="586" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="37" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#006958;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="899" y="718" as="sourcePoint" />
+            <mxPoint x="633" y="718" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="38" parent="1" vertex="1" value="Yes, sufficient funds" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="637" y="689" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="633" y="763" as="sourcePoint" />
+            <mxPoint x="899" y="763" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="40" parent="1" vertex="1" value="Debit PKR 5,000" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="637" y="734" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#006958;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="899" y="808" as="sourcePoint" />
+            <mxPoint x="633" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42" parent="1" vertex="1" value="Debit confirmed" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="637" y="779" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="43" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#006958;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="633" y="853" as="sourcePoint" />
+            <mxPoint x="367" y="853" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="44" parent="1" vertex="1" value="Withdrawal approved" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="371" y="824" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="45" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#006958;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="898" as="sourcePoint" />
+            <mxPoint x="101" y="898" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="46" parent="1" vertex="1" value="Dispense PKR 5,000" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="105" y="869" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="47" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#006958;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="943" as="sourcePoint" />
+            <mxPoint x="101" y="943" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="48" parent="1" vertex="1" value="Display &quot;Withdrawal successful&quot;" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#006958;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="105" y="914" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="49" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#9D3928;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="899" y="1040" as="sourcePoint" />
+            <mxPoint x="633" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="50" parent="1" vertex="1" value="No, insufficient funds" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#9D3928;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="637" y="1011" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="51" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#9D3928;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="633" y="1082" as="sourcePoint" />
+            <mxPoint x="367" y="1082" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52" parent="1" vertex="1" value="Declined (insufficient funds)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#9D3928;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="371" y="1053" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="53" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#9D3928;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="1124" as="sourcePoint" />
+            <mxPoint x="101" y="1124" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="54" parent="1" vertex="1" value="Display &quot;Insufficient funds&quot;" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#9D3928;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="105" y="1095" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="55" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#9D3928;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="633" y="1234" as="sourcePoint" />
+            <mxPoint x="367" y="1234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="56" parent="1" vertex="1" value="PIN rejected" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#9D3928;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="371" y="1205" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="57" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#9D3928;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="367" y="1274" as="sourcePoint" />
+            <mxPoint x="101" y="1274" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58" parent="1" vertex="1" value="Display &quot;Invalid PIN&quot;" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#9D3928;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="105" y="1245" width="258" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="59" parent="1" edge="1" style="endArrow=block;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=0;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="1354" as="sourcePoint" />
+            <mxPoint x="112" y="1354" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="60" parent="1" vertex="1" value="Request or action" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="125" y="1338" width="218" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="61" parent="1" edge="1" style="endArrow=open;endSize=9;strokeWidth=1.6;strokeColor=#15304A;dashed=1;dashPattern=5 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="1354" as="sourcePoint" />
+            <mxPoint x="412" y="1354" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="62" parent="1" vertex="1" value="Reply" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#15304A;fontSize=16;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="425" y="1338" width="150" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="63" parent="1" vertex="1" value="Read downwards. Follow one branch per alt." style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;fontColor=#516980;fontSize=16;fontStyle=0;align=left;verticalAlign=middle;spacing=0;">
+          <mxGeometry x="539" y="1338" width="420" height="32" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
